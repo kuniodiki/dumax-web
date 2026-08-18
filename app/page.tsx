@@ -1,6 +1,5 @@
 import React from "react";
 import { HomeHero } from "@/components/sections/home-hero";
-import { HomeStats } from "@/components/sections/home-stats";
 import { HomeSolutions } from "@/components/sections/home-solutions";
 import { HomeProblems } from "@/components/sections/home-problems";
 import { HomePlatform } from "@/components/sections/home-platform";
@@ -14,7 +13,6 @@ export default function HomePage() {
   return (
     <>
       <HomeHero />
-      <HomeStats />
       <HomeSolutions />
       <HomeProblems />
       <HomePlatform />

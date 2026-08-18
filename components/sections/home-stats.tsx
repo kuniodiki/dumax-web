@@ -30,22 +30,31 @@ export function HomeStats() {
     <Section className="border-b border-border-light bg-surface-light py-12 sm:py-16">
       <Container>
         <div className="grid grid-cols-2 gap-6 sm:gap-8 lg:grid-cols-4">
-          {stats.map((stat) => (
-            <div
-              key={stat.label}
-              className="space-y-1 rounded-xl border border-border-light bg-bg-muted p-5 sm:p-6 transition-colors duration-150 hover:border-brand-green/40"
-            >
-              <span className="text-display sm:text-h1 font-bold text-text-primary block tracking-tight">
-                {stat.value}
-              </span>
-              <span className="text-body font-bold text-text-primary block">
-                {stat.label}
-              </span>
-              <p className="text-small text-text-secondary pt-1 leading-relaxed">
-                {stat.description}
-              </p>
-            </div>
-          ))}
+          {stats.map((stat) => {
+            const isWordMetric = stat.value === "Cobertura";
+            return (
+              <div
+                key={stat.label}
+                className="space-y-1 rounded-xl border border-border-light bg-bg-muted p-5 sm:p-6 transition-colors duration-150 hover:border-brand-green/40"
+              >
+                <span
+                  className={`font-bold text-text-primary block tracking-tight ${
+                    isWordMetric
+                      ? "text-[1.875rem] sm:text-[2.25rem] lg:text-[2.625rem] leading-[1.08]"
+                      : "text-display sm:text-h1"
+                  }`}
+                >
+                  {stat.value}
+                </span>
+                <span className="text-body font-bold text-text-primary block">
+                  {stat.label}
+                </span>
+                <p className="text-small text-text-secondary pt-1 leading-relaxed">
+                  {stat.description}
+                </p>
+              </div>
+            );
+          })}
         </div>
       </Container>
     </Section>
