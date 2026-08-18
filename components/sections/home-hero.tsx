@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
@@ -65,107 +66,44 @@ export function HomeHero() {
             </div>
           </div>
 
-          {/* Right Column: Telematics Interface Preview */}
+          {/* Right Column: Real DUMAX LITE Telematics Interface */}
           <div className="lg:col-span-5">
-            <div className="rounded-xl border border-border-dark bg-surface-dark p-5 sm:p-6 shadow-2xl space-y-4">
+            <div className="rounded-[16px] border border-border-dark bg-surface-dark overflow-hidden shadow-2xl flex flex-col">
               {/* Header Bar */}
-              <div className="flex items-center justify-between border-b border-border-dark pb-3">
-                <div className="flex items-center gap-2">
-                  <span className="h-2.5 w-2.5 rounded-full bg-brand-green animate-pulse" />
-                  <span className="text-label text-text-inverse font-medium">
-                    MONITOREO EN TIEMPO REAL
+              <div className="flex items-center justify-between border-b border-border-dark px-4 py-3 bg-surface-dark-secondary/80">
+                <div className="flex items-center gap-2.5">
+                  <span className="h-2.5 w-2.5 rounded-full bg-brand-green" />
+                  <span className="text-label font-bold text-text-inverse tracking-wide">
+                    DUMAX LITE
+                  </span>
+                  <span className="text-[12px] text-text-muted hidden sm:inline">
+                    · Monitoreo y gestión de flota
                   </span>
                 </div>
-                <span className="text-label text-text-muted">
-                  Flota Activa
+                <span className="rounded bg-brand-green/15 text-brand-green text-[11px] font-medium px-2 py-0.5 border border-brand-green/20">
+                  En vivo
                 </span>
               </div>
 
-              {/* Status Cards */}
-              <div className="space-y-3">
-                {/* Unit 1 */}
-                <div className="rounded-lg border border-border-dark bg-surface-dark-secondary p-3.5 flex items-center justify-between">
-                  <div className="space-y-1">
-                    <div className="flex items-center gap-2">
-                      <span className="text-body font-bold text-text-inverse">
-                        Unidad 014
-                      </span>
-                      <span className="inline-flex items-center rounded px-2 py-0.5 text-[11px] font-medium bg-brand-green/15 text-brand-green">
-                        En movimiento
-                      </span>
-                    </div>
-                    <p className="text-small text-text-inverse-secondary">
-                      Ruta México — Querétaro · 82 km/h
-                    </p>
-                  </div>
-                  <div className="text-right">
-                    <span className="text-label font-bold text-text-inverse block">
-                      94%
-                    </span>
-                    <span className="text-[11px] text-text-muted">
-                      Combustible
-                    </span>
-                  </div>
-                </div>
-
-                {/* Unit 2 */}
-                <div className="rounded-lg border border-border-dark bg-surface-dark-secondary p-3.5 flex items-center justify-between">
-                  <div className="space-y-1">
-                    <div className="flex items-center gap-2">
-                      <span className="text-body font-bold text-text-inverse">
-                        Unidad 027
-                      </span>
-                      <span className="inline-flex items-center rounded px-2 py-0.5 text-[11px] font-medium bg-white/10 text-text-inverse-secondary">
-                        Detenida
-                      </span>
-                    </div>
-                    <p className="text-small text-text-inverse-secondary">
-                      CEDIS Norte · Motor apagado
-                    </p>
-                  </div>
-                  <div className="text-right">
-                    <span className="text-label font-bold text-text-inverse block">
-                      78%
-                    </span>
-                    <span className="text-[11px] text-text-muted">
-                      Combustible
-                    </span>
-                  </div>
-                </div>
-
-                {/* Unit 3 / Event */}
-                <div className="rounded-lg border border-border-dark bg-surface-dark-secondary p-3.5 flex items-center justify-between">
-                  <div className="space-y-1">
-                    <div className="flex items-center gap-2">
-                      <span className="text-body font-bold text-text-inverse">
-                        Unidad 089
-                      </span>
-                      <span className="inline-flex items-center rounded px-2 py-0.5 text-[11px] font-medium bg-brand-green/15 text-brand-green">
-                        En movimiento
-                      </span>
-                    </div>
-                    <p className="text-small text-text-inverse-secondary">
-                      Arribo a Geocerca Autorizada
-                    </p>
-                  </div>
-                  <div className="text-right">
-                    <span className="text-label font-bold text-brand-green block">
-                      Normal
-                    </span>
-                    <span className="text-[11px] text-text-muted">
-                      Temp: -18°C
-                    </span>
-                  </div>
-                </div>
+              {/* Real Screenshot Preview */}
+              <div className="relative w-full h-[280px] sm:h-[340px] lg:h-[380px] bg-brand-black overflow-hidden">
+                <Image
+                  src="/images/PANEL PRINCIPAL DUMAX LITE.png"
+                  alt="Interfaz de DUMAX LITE mostrando monitoreo de unidades y mapa en tiempo real"
+                  fill
+                  priority
+                  sizes="(max-width: 1024px) 100vw, 42vw"
+                  className="object-cover object-left-top"
+                />
               </div>
 
-              {/* Bottom Summary Bar */}
-              <div className="rounded-lg bg-brand-black p-3 flex items-center justify-between text-small border border-border-dark">
-                <span className="text-text-inverse-secondary">
-                  Telemetría y sensores activos
+              {/* Footer Bar */}
+              <div className="flex items-center justify-between border-t border-border-dark px-4 py-2.5 bg-surface-dark text-small">
+                <span className="text-text-inverse-secondary text-[13px]">
+                  Monitoreo y gestión de flota
                 </span>
-                <span className="text-brand-green font-medium">
-                  Operación segura
+                <span className="text-brand-green font-medium text-[12px]">
+                  Telemetría activa
                 </span>
               </div>
             </div>

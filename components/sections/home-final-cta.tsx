@@ -35,7 +35,7 @@ export function HomeFinalCTA() {
           </div>
 
           <p className="text-label text-text-muted pt-4">
-            Sin compromisos iniciales · Asesoría técnica especializada para empresas en México
+            Asesoría técnica especializada para empresas en México
           </p>
         </div>
       </Container>
