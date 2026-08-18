@@ -1,26 +1,243 @@
 @import "tailwindcss";
 
 :root {
+  /* Brand Tokens */
+  --brand-green: #70f848;
+  --brand-black: #0c0c0c;
+  --brand-charcoal: #161719;
+  --brand-dark-surface: #1c1d20;
+
+  /* Light Environment */
   --background: #ffffff;
-  --foreground: #171717;
+  --background-muted: #f7f8f7;
+  --surface: #ffffff;
+  --surface-secondary: #f1f3f2;
+  --text-primary: #171a1d;
+  --text-secondary: #475467;
+  --text-muted: #667085;
+  --border-light: #e6e8ea;
+
+  /* Dark Environment */
+  --background-dark: #0c0c0c;
+  --surface-dark: #161719;
+  --surface-dark-secondary: #1c1d20;
+  --text-inverse: #ffffff;
+  --text-inverse-secondary: rgba(255, 255, 255, 0.72);
+  --border-dark: rgba(255, 255, 255, 0.12);
+
+  /* Semantic Tokens */
+  --success: #16a34a;
+  --warning: #f59e0b;
+  --danger: #dc2626;
+  --info: #2563eb;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@theme {
+  --font-sans: var(--font-roboto), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Brand Colors */
+  --color-brand-green: var(--brand-green);
+  --color-brand-black: var(--brand-black);
+  --color-brand-charcoal: var(--brand-charcoal);
+  --color-brand-dark-surface: var(--brand-dark-surface);
+
+  /* Light Colors */
+  --color-bg-light: var(--background);
+  --color-bg-muted: var(--background-muted);
+  --color-surface-light: var(--surface);
+  --color-surface-secondary: var(--surface-secondary);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-border-light: var(--border-light);
+
+  /* Dark Colors */
+  --color-bg-dark: var(--background-dark);
+  --color-surface-dark: var(--surface-dark);
+  --color-surface-dark-secondary: var(--surface-dark-secondary);
+  --color-text-inverse: var(--text-inverse);
+  --color-text-inverse-secondary: var(--text-inverse-secondary);
+  --color-border-dark: var(--border-dark);
+
+  /* Semantic Colors */
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-info: var(--info);
+
+  /* Radius Tokens */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Base Styles */
+html {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--background-muted);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background-color: var(--brand-green);
+  color: var(--brand-black);
+}
+
+/* Typography Utility Classes */
+.text-display-xl {
+  font-size: 2.75rem;
+  line-height: 1.02;
+  font-weight: 900;
+  letter-spacing: -0.035em;
+}
+
+@media (min-width: 768px) {
+  .text-display-xl {
+    font-size: 3.75rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .text-display-xl {
+    font-size: 4.5rem;
+  }
+}
+
+.text-display {
+  font-size: 2.75rem;
+  line-height: 1.05;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+@media (min-width: 768px) {
+  .text-display {
+    font-size: 3.375rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .text-display {
+    font-size: 4rem;
+  }
+}
+
+.text-h1 {
+  font-size: 2.5rem;
+  line-height: 1.08;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+@media (min-width: 768px) {
+  .text-h1 {
+    font-size: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .text-h1 {
+    font-size: 3.5rem;
+  }
+}
+
+.text-h2 {
+  font-size: 2.125rem;
+  line-height: 1.12;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+@media (min-width: 768px) {
+  .text-h2 {
+    font-size: 2.375rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .text-h2 {
+    font-size: 2.75rem;
+  }
+}
+
+.text-h3 {
+  font-size: 1.75rem;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+@media (min-width: 768px) {
+  .text-h3 {
+    font-size: 1.875rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .text-h3 {
+    font-size: 2rem;
+  }
+}
+
+.text-h4 {
+  font-size: 1.375rem;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+@media (min-width: 768px) {
+  .text-h4 {
+    font-size: 1.5rem;
+  }
+}
+
+.text-body-xl {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.text-body-lg {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.text-body {
+  font-size: 1rem;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.text-small {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+.text-label {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+}
+
+.text-eyebrow {
+  font-size: 0.75rem;
+  line-height: 1.4;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+@media (min-width: 640px) {
+  .text-eyebrow {
+    font-size: 0.8125rem;
+  }
 }
