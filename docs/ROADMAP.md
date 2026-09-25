@@ -162,13 +162,13 @@ control-combustible
 
 ```text
 ecodriving
-mantenimiento-fleetrun
+mantenimiento
 logistica-entregas
-transporte-personal-nimbus
+transporte-personal
 costos-operacion
 eficiencia-flota
 formularios-inspecciones
-agricultura-hecterra
+gestion-agricola
 ```
 
 ### Tecnología

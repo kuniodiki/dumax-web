@@ -178,6 +178,23 @@ Public naming must remain:
 - DUMAX Pro
 - DUMAX Premium
 
+## Module White-Label Mapping (Internal to Public)
+
+In public content, do NOT use underlying provider or internal module names. Always use the official DUMAX public solution names:
+
+| Internal / Provider Name (DO NOT PUBLISH) | Official DUMAX Public Name | Public URL Slug |
+|---|---|---|
+| Fleetrun | Gestión de mantenimiento | `/soluciones/eficiencia/mantenimiento` |
+| Logistics | Logística y entregas | `/soluciones/eficiencia/logistica-entregas` |
+| Nimbus | Transporte de personal | `/soluciones/eficiencia/transporte-personal` |
+| Hecterra | Gestión agrícola | `/soluciones/eficiencia/gestion-agricola` |
+
+Explicit rules:
+- **Fleetrun** = nombre interno/proveedor; no publicar. Usar públicamente: **Gestión de mantenimiento**.
+- **Logistics** = nombre interno/proveedor; no publicar. Usar públicamente: **Logística y entregas**.
+- **Nimbus** = nombre interno/proveedor; no publicar. Usar públicamente: **Transporte de personal**.
+- **Hecterra** = nombre interno/proveedor; no publicar. Usar públicamente: **Gestión agrícola**.
+
 ---
 
 # 6. DUMAX Lite Screenshot Rule

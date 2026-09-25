@@ -168,13 +168,13 @@ Busca:
 │   │
 │   ├── eficiencia/
 │   │   ├── ecodriving/
-│   │   ├── mantenimiento-fleetrun/
+│   │   ├── mantenimiento/
 │   │   ├── logistica-entregas/
-│   │   ├── transporte-personal-nimbus/
+│   │   ├── transporte-personal/
 │   │   ├── costos-operacion/
 │   │   ├── eficiencia-flota/
 │   │   ├── formularios-inspecciones/
-│   │   └── agricultura-hecterra/
+│   │   └── gestion-agricola/
 │   │
 │   ├── cumplimiento/
 │   │
@@ -744,13 +744,13 @@ Ruta:
 Módulos:
 
 * Ecodriving
-* Fleetrun
-* Logistics
-* Nimbus
+* Gestión de mantenimiento
+* Logística y entregas
+* Transporte de personal
 * Costos de operación
 * Eficiencia de flota
 * Formularios
-* Hecterra
+* Gestión agrícola
 
 Todos esos módulos aparecen actualmente en el portafolio de eficiencia.
 
@@ -886,7 +886,7 @@ Soluciones:
 * GPS;
 * seguridad;
 * combustible;
-* Logistics;
+* Logística y entregas;
 * Ecodriving;
 * mantenimiento.
 
@@ -934,7 +934,7 @@ Problemas:
 
 Solución destacada:
 
-Hecterra.
+Gestión agrícola.
 
 ---
 
@@ -949,7 +949,7 @@ Problemas:
 
 Solución destacada:
 
-Nimbus.
+Transporte de personal.
 
 ---
 

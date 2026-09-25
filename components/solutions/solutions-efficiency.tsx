@@ -56,14 +56,14 @@ export function SolutionsEfficiency() {
             </div>
           </div>
 
-          {/* Card 2: Mantenimiento Preventivo Fleetrun */}
+          {/* Card 2: Gestión de mantenimiento */}
           <div className="rounded-2xl border border-border-light bg-bg-muted p-7 sm:p-8 flex flex-col justify-between hover:border-brand-green/40 transition-colors">
             <div className="space-y-3">
               <span className="text-eyebrow font-mono font-bold text-brand-green">
-                FLEETRUN
+                MANTENIMIENTO
               </span>
               <h3 className="text-h3 font-bold text-text-primary">
-                Mantenimiento preventivo
+                Gestión de mantenimiento
               </h3>
               <p className="text-small text-text-secondary leading-relaxed">
                 Control de servicios por kilometraje, horas de motor o intervalos de tiempo para llevar el historial y programación de mantenimiento de las unidades.
@@ -74,14 +74,14 @@ export function SolutionsEfficiency() {
             </div>
           </div>
 
-          {/* Card 3: Logística y Rutas */}
+          {/* Card 3: Logística y entregas */}
           <div className="rounded-2xl border border-border-light bg-bg-muted p-7 sm:p-8 flex flex-col justify-between hover:border-brand-green/40 transition-colors">
             <div className="space-y-3">
               <span className="text-eyebrow font-mono font-bold text-brand-green">
-                LOGISTICS
+                LOGÍSTICA Y ENTREGAS
               </span>
               <h3 className="text-h3 font-bold text-text-primary">
-                Logística y distribución
+                Logística y entregas
               </h3>
               <p className="text-small text-text-secondary leading-relaxed">
                 Planeación de pedidos, ordenamiento de secuencias de entrega y seguimiento al cumplimiento del itinerario previsto.
@@ -92,11 +92,11 @@ export function SolutionsEfficiency() {
             </div>
           </div>
 
-          {/* Card 4: Transporte de Personal Nimbus */}
+          {/* Card 4: Transporte de personal */}
           <div className="rounded-2xl border border-border-light bg-bg-muted p-7 sm:p-8 flex flex-col justify-between hover:border-brand-green/40 transition-colors">
             <div className="space-y-3">
               <span className="text-eyebrow font-mono font-bold text-brand-green">
-                NIMBUS
+                TRANSPORTE DE PERSONAL
               </span>
               <h3 className="text-h3 font-bold text-text-primary">
                 Transporte de personal
@@ -135,7 +135,7 @@ export function SolutionsEfficiency() {
                 MÓDULOS ESPECIALIZADOS
               </span>
               <h4 className="text-body font-bold text-text-primary">
-                Formularios e inspecciones digitales + Agricultura de precisión (Hecterra)
+                Formularios e inspecciones digitales + Gestión agrícola
               </h4>
               <p className="text-small text-text-secondary">
                 Checklists de pre-viaje para operadores y control de hectáreas trabajadas para maquinaria pesada y agro.

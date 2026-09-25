@@ -84,13 +84,13 @@ Subrutas:
 /soluciones/seguridad/control-combustible
 
 /soluciones/eficiencia/ecodriving
-/soluciones/eficiencia/mantenimiento-fleetrun
+/soluciones/eficiencia/mantenimiento
 /soluciones/eficiencia/logistica-entregas
-/soluciones/eficiencia/transporte-personal-nimbus
+/soluciones/eficiencia/transporte-personal
 /soluciones/eficiencia/costos-operacion
 /soluciones/eficiencia/eficiencia-flota
 /soluciones/eficiencia/formularios-inspecciones
-/soluciones/eficiencia/agricultura-hecterra
+/soluciones/eficiencia/gestion-agricola
 
 /soluciones/tecnologia/integraciones
 /soluciones/tecnologia/api-webservices

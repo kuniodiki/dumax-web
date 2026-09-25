@@ -19,7 +19,7 @@ export function EfficiencyPillars() {
 
         {/* Bento Grid Editorial Composition */}
         <div className="space-y-6">
-          {/* Row 1: Ecodriving (2 cols) + Fleetrun (1 col) */}
+          {/* Row 1: Ecodriving (2 cols) + Gestión de mantenimiento (1 col) */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
             {/* Ecodriving - Featured Wide Card */}
             <div className="lg:col-span-8 rounded-2xl border border-border-light bg-surface-light p-7 sm:p-8 flex flex-col justify-between hover:border-brand-green/50 transition-all duration-200 shadow-sm group">
@@ -73,7 +73,7 @@ export function EfficiencyPillars() {
               </div>
             </div>
 
-            {/* Mantenimiento / Fleetrun */}
+            {/* Gestión de mantenimiento */}
             <div className="lg:col-span-4 rounded-2xl border border-border-light bg-surface-light p-7 sm:p-8 flex flex-col justify-between hover:border-brand-green/50 transition-all duration-200 shadow-sm group">
               <div className="space-y-4">
                 <div className="flex items-center justify-between">
@@ -81,11 +81,11 @@ export function EfficiencyPillars() {
                     GESTIÓN DE UNIDADES
                   </span>
                   <span className="text-[11px] font-medium text-text-muted rounded bg-surface-secondary px-2 py-0.5 border border-border-light">
-                    Fleetrun
+                    Servicios de taller
                   </span>
                 </div>
                 <h3 className="text-h3 font-bold text-text-primary group-hover:text-brand-green transition-colors">
-                  Mantenimiento
+                  Gestión de mantenimiento
                 </h3>
                 <p className="text-small text-text-secondary leading-relaxed">
                   Organiza servicios, historial y seguimiento de mantenimiento según la información disponible de cada unidad.
@@ -111,7 +111,7 @@ export function EfficiencyPillars() {
                   Seguimiento de servicios e historial
                 </span>
                 <Link
-                  href="/soluciones/eficiencia/mantenimiento-fleetrun"
+                  href="/soluciones/eficiencia/mantenimiento"
                   className="text-small font-bold text-brand-green hover:underline flex items-center gap-1 group-hover:translate-x-0.5 transition-transform"
                 >
                   <span>Conocer</span>
@@ -121,7 +121,7 @@ export function EfficiencyPillars() {
             </div>
           </div>
 
-          {/* Row 2: Logística + Nimbus + Costos (3 cols) */}
+          {/* Row 2: Logística + Transporte de personal + Costos (3 cols) */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {/* Logística y entregas */}
             <div className="rounded-2xl border border-border-light bg-surface-light p-6 sm:p-7 flex flex-col justify-between hover:border-brand-green/50 transition-all duration-200 shadow-sm group">
@@ -158,7 +158,7 @@ export function EfficiencyPillars() {
               </div>
             </div>
 
-            {/* Transporte de personal / Nimbus */}
+            {/* Transporte de personal */}
             <div className="rounded-2xl border border-border-light bg-surface-light p-6 sm:p-7 flex flex-col justify-between hover:border-brand-green/50 transition-all duration-200 shadow-sm group">
               <div className="space-y-3">
                 <span className="text-caption font-mono font-bold text-brand-green uppercase tracking-wider block">
@@ -184,7 +184,7 @@ export function EfficiencyPillars() {
               <div className="pt-4 mt-4 border-t border-border-light flex items-center justify-between">
                 <span className="text-caption text-text-muted">Rutas, paradas y horarios</span>
                 <Link
-                  href="/soluciones/eficiencia/transporte-personal-nimbus"
+                  href="/soluciones/eficiencia/transporte-personal"
                   className="text-small font-bold text-brand-green hover:underline flex items-center gap-1 group-hover:translate-x-0.5 transition-transform"
                 >
                   <span>Conocer</span>
@@ -301,14 +301,14 @@ export function EfficiencyPillars() {
               </div>
             </div>
 
-            {/* Agricultura / Hecterra */}
+            {/* Gestión agrícola */}
             <div className="rounded-2xl border border-border-light bg-surface-light p-6 sm:p-7 flex flex-col justify-between hover:border-brand-green/50 transition-all duration-200 shadow-sm group">
               <div className="space-y-3">
                 <span className="text-caption font-mono font-bold text-brand-green uppercase tracking-wider block">
                   AGRO Y MAQUINARIA
                 </span>
                 <h3 className="text-h4 font-bold text-text-primary group-hover:text-brand-green transition-colors">
-                  Agricultura (Hecterra)
+                  Gestión agrícola
                 </h3>
                 <p className="text-small text-text-secondary leading-relaxed">
                   Da seguimiento a trabajos de campo, áreas y operaciones agrícolas mediante información registrada durante la actividad.
@@ -327,7 +327,7 @@ export function EfficiencyPillars() {
               <div className="pt-4 mt-4 border-t border-border-light flex items-center justify-between">
                 <span className="text-caption text-text-muted">Campos, zonas y operaciones agrícolas</span>
                 <Link
-                  href="/soluciones/eficiencia/agricultura-hecterra"
+                  href="/soluciones/eficiencia/gestion-agricola"
                   className="text-small font-bold text-brand-green hover:underline flex items-center gap-1 group-hover:translate-x-0.5 transition-transform"
                 >
                   <span>Conocer</span>

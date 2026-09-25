@@ -31,13 +31,13 @@ const solutionCategories: SolutionCategory[] = [
     href: "/soluciones/eficiencia",
     items: [
       { label: "Ecodriving", href: "/soluciones/eficiencia/ecodriving" },
-      { label: "Mantenimiento", href: "/soluciones/eficiencia/mantenimiento-fleetrun" },
-      { label: "Logística", href: "/soluciones/eficiencia/logistica-entregas" },
-      { label: "Transporte de personal", href: "/soluciones/eficiencia/transporte-personal-nimbus" },
+      { label: "Gestión de mantenimiento", href: "/soluciones/eficiencia/mantenimiento" },
+      { label: "Logística y entregas", href: "/soluciones/eficiencia/logistica-entregas" },
+      { label: "Transporte de personal", href: "/soluciones/eficiencia/transporte-personal" },
       { label: "Costos de operación", href: "/soluciones/eficiencia/costos-operacion" },
       { label: "Eficiencia de flota", href: "/soluciones/eficiencia/eficiencia-flota" },
       { label: "Formularios e inspecciones", href: "/soluciones/eficiencia/formularios-inspecciones" },
-      { label: "Agricultura", href: "/soluciones/eficiencia/agricultura-hecterra" },
+      { label: "Gestión agrícola", href: "/soluciones/eficiencia/gestion-agricola" },
     ],
   },
   {
