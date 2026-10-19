@@ -1444,10 +1444,14 @@ Update this table whenever assets are added.
 
 | Asset                 | Path              | Type            | Status              | Notes                           |
 | --------------------- | ----------------- | --------------- | ------------------- | ------------------------------- |
-| DUMAX primary logo    | `public/brand/`   | Logo            | AVAILABLE           | Exact filename to be documented |
-| DUMAX white logo      | `public/brand/`   | Logo            | AVAILABLE           | Intended for dark backgrounds   |
-| DUMAX black/dark logo | `public/brand/`   | Logo            | AVAILABLE           | Intended for light backgrounds  |
-| DUMAX isotipo         | —                 | Logo            | PENDING BRAND ASSET | No confirmed independent asset  |
+| DUMAX logo (dark text) | `public/brand/Logotipo.png`, `public/brand/logo/dumax-logo-color.*` | Logo | AVAILABLE | Light backgrounds; trimmed web copies in `logo/` |
+| DUMAX white logo      | `public/brand/Logotipo blanco.png`, `public/brand/logo/dumax-logo-white.*` | Logo | AVAILABLE | Dark backgrounds |
+| DUMAX legacy logo     | `public/brand/Logo Dumax-04 (1).png` | Logo | LEGACY | Flat green + gray text; do not use on web |
+| DUMAX isotipo         | `public/brand/isotipo/` | Logo | DERIVED — PENDING VALIDATION | Cropped from official logo, not redrawn |
+| Favicons / app icons  | `public/icons/`, `public/site.webmanifest` | Icons | AVAILABLE | Built from derived isotipo; not yet wired in `app/` |
+| Open Graph image      | `public/brand/og/dumax-og-default.*` | Social | AVAILABLE | 1200×630; not yet wired in metadata |
+| Brand tokens / board  | `public/brand/dumax-brand-tokens.json`, `dumax-brand-board.png` | Reference | AVAILABLE | Mirrors this document |
+| Vector logo (SVG)     | —                 | Logo            | PENDING BRAND ASSET | Request from DUMAX              |
 | Corporate photography | `public/images/`  | Photography     | PENDING             | Add approved photography        |
 | Devices               | `public/devices/` | Product imagery | PENDING             | Add approved hardware imagery   |
 | Customer logos        | `public/clients/` | Logos           | PENDING             | Only authorized customers       |

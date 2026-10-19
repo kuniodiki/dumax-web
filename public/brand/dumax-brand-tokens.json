@@ -1,0 +1,115 @@
+{
+  "$description": "DUMAX Digital Brand System v1 — fuente: docs/BRAND.md. Propuesta web, no paleta corporativa oficial.",
+  "typography": {
+    "family": "Roboto",
+    "weights": {
+      "display": 900,
+      "heading": 700,
+      "ui": 500,
+      "body": 400
+    }
+  },
+  "colors": [
+    {
+      "name": "DUMAX Green",
+      "hex": "#70F848",
+      "group": "brand",
+      "usage": "Acento: CTAs, métricas clave, estados activos (5–10%)"
+    },
+    {
+      "name": "DUMAX Black",
+      "hex": "#0C0C0C",
+      "group": "brand",
+      "usage": "Hero, footer, secciones oscuras"
+    },
+    {
+      "name": "DUMAX Charcoal",
+      "hex": "#161719",
+      "group": "brand",
+      "usage": "Cards oscuras, mockups, overlays"
+    },
+    {
+      "name": "DUMAX Dark Surface",
+      "hex": "#1C1D20",
+      "group": "brand",
+      "usage": "Separación entre niveles oscuros"
+    },
+    {
+      "name": "DUMAX White",
+      "hex": "#FFFFFF",
+      "group": "neutral",
+      "usage": "Texto sobre oscuro, cards claras"
+    },
+    {
+      "name": "DUMAX Off White",
+      "hex": "#F7F8F7",
+      "group": "neutral",
+      "usage": "Fondo claro preferido"
+    },
+    {
+      "name": "Light Surface",
+      "hex": "#F1F3F2",
+      "group": "neutral",
+      "usage": "Secciones secundarias"
+    },
+    {
+      "name": "Text Primary",
+      "hex": "#171A1D",
+      "group": "text",
+      "usage": "Texto principal sobre claro"
+    },
+    {
+      "name": "Text Secondary",
+      "hex": "#475467",
+      "group": "text",
+      "usage": "Texto de apoyo"
+    },
+    {
+      "name": "Text Muted",
+      "hex": "#667085",
+      "group": "text",
+      "usage": "Información secundaria"
+    },
+    {
+      "name": "Border Light",
+      "hex": "#E6E8EA",
+      "group": "neutral",
+      "usage": "Bordes, separadores, campos"
+    },
+    {
+      "name": "Success",
+      "hex": "#16A34A",
+      "group": "semantic",
+      "usage": "Solo estados de sistema"
+    },
+    {
+      "name": "Warning",
+      "hex": "#F59E0B",
+      "group": "semantic",
+      "usage": "Solo estados de sistema"
+    },
+    {
+      "name": "Danger",
+      "hex": "#DC2626",
+      "group": "semantic",
+      "usage": "Solo estados de sistema"
+    },
+    {
+      "name": "Information",
+      "hex": "#2563EB",
+      "group": "semantic",
+      "usage": "Solo estados de sistema"
+    }
+  ],
+  "radius": {
+    "sm": "6px",
+    "md": "10px",
+    "lg": "14px",
+    "xl": "18px"
+  },
+  "colorRatio": {
+    "neutralsBlackWhite": "70–85%",
+    "graySurfaces": "10–20%",
+    "dumaxGreen": "5–10%"
+  }
+}
