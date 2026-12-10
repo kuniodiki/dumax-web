@@ -2,6 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/container";
+import { DUMAX_CONTACT } from "@/lib/demo-request";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
@@ -29,6 +30,28 @@ export function Footer() {
             <p className="text-small text-text-inverse-secondary leading-relaxed max-w-xs">
               Tecnología para conectar, proteger y optimizar operaciones de flota.
             </p>
+            <div className="space-y-1.5 pt-2 text-small text-text-inverse-secondary">
+              <a
+                href={`mailto:${DUMAX_CONTACT.email}`}
+                className="block hover:text-brand-green transition-colors"
+              >
+                {DUMAX_CONTACT.email}
+              </a>
+              <a
+                href={DUMAX_CONTACT.phoneHref}
+                className="block hover:text-brand-green transition-colors"
+              >
+                Llamadas: {DUMAX_CONTACT.phoneDisplay}
+              </a>
+              <a
+                href={DUMAX_CONTACT.whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block hover:text-brand-green transition-colors"
+              >
+                WhatsApp: {DUMAX_CONTACT.whatsappDisplay}
+              </a>
+            </div>
           </div>
 
           {/* Column 2: Soluciones */}

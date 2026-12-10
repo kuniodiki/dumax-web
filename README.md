@@ -77,6 +77,8 @@ NEXT_PUBLIC_SITE_URL=https://www.dumaxst.com
   - **DUMAX Premium:** https://gps.dumaxst.com/
   - **DUMAX Pro:** https://gps2.dumaxst.com/new/?login=1
   - **DUMAX Lite:** https://app.dumaxst.com/
+- `/solicitar-demo` — Cuestionario comercial de solicitud de demostración + envío directo por WhatsApp (`81 1454 5538`) / correo (`Help@dumaxst.com`) y API `/api/demo` (opcionalmente conectable vía `DEMO_WEBHOOK_URL`)
+- `/contacto` — Canales oficiales de atención DUMAX (Llamadas `811 454 55 38`, WhatsApp `81 1454 5538`, correo `Help@dumaxst.com`)
 - `/soluciones` — Hub general de soluciones
 - `/soluciones/seguridad` — Hub de soluciones de seguridad
   - `/soluciones/seguridad/monitoreo-gps`
@@ -88,7 +90,7 @@ NEXT_PUBLIC_SITE_URL=https://www.dumaxst.com
   - `/soluciones/eficiencia/mantenimiento`
 
 ### Secciones en estado "Próximamente"
-Todas las rutas secundarias aún en desarrollo (`/industrias/*`, `/soluciones/tecnologia/*`, `/soluciones/cumplimiento`, módulos restantes de eficiencia, `/nosotros`, `/casos-de-exito`, `/recursos/*`, `/accesorios`, `/contacto`, `/solicitar-demo`, `/aviso-privacidad`, `/terminos`) responden con una vista corporativa de **Próximamente** (`noindex`) y enlaces hacia las soluciones activas y al acceso a plataformas.
+Todas las rutas secundarias aún en desarrollo (`/industrias/*`, `/soluciones/tecnologia/*`, `/soluciones/cumplimiento`, módulos restantes de eficiencia, `/nosotros`, `/casos-de-exito`, `/recursos/*`, `/accesorios`, `/aviso-privacidad`, `/terminos`) responden con una vista corporativa de **Próximamente** (`noindex`) y enlaces hacia las soluciones activas y al acceso a plataformas.
 
 Asimismo, cualquier URL antigua heredada del sitio anterior en WordPress muestra una página corporativa con acceso directo a **Entrar a plataforma** y **Explorar soluciones**.
 
