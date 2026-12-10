@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect, useRef, useCallback } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/layout/container";
@@ -12,12 +12,55 @@ export function Navbar() {
   const [isMegaMenuOpen, setIsMegaMenuOpen] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const navRef = useRef<HTMLElement>(null);
+  const closeTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const openedByHoverAtRef = useRef<number>(0);
+
+  const clearCloseTimeout = useCallback(() => {
+    if (closeTimeoutRef.current) {
+      clearTimeout(closeTimeoutRef.current);
+      closeTimeoutRef.current = null;
+    }
+  }, []);
+
+  const closeMegaMenuImmediate = useCallback(() => {
+    clearCloseTimeout();
+    setIsMegaMenuOpen(false);
+  }, [clearCloseTimeout]);
+
+  const handleMegaMenuEnter = () => {
+    clearCloseTimeout();
+    if (!isMegaMenuOpen) {
+      openedByHoverAtRef.current = Date.now();
+      setIsMegaMenuOpen(true);
+    }
+  };
+
+  const handleMegaMenuLeave = () => {
+    clearCloseTimeout();
+    closeTimeoutRef.current = setTimeout(() => {
+      setIsMegaMenuOpen(false);
+    }, 160);
+  };
+
+  const handleSolucionesClick = () => {
+    clearCloseTimeout();
+    if (isMegaMenuOpen && Date.now() - openedByHoverAtRef.current < 350) {
+      return;
+    }
+    setIsMegaMenuOpen((prev) => !prev);
+  };
+
+  useEffect(() => {
+    return () => {
+      clearCloseTimeout();
+    };
+  }, [clearCloseTimeout]);
 
   // Close mega menu on click outside
   useEffect(() => {
     function handleClickOutside(event: MouseEvent) {
       if (navRef.current && !navRef.current.contains(event.target as Node)) {
-        setIsMegaMenuOpen(false);
+        closeMegaMenuImmediate();
       }
     }
     if (isMegaMenuOpen) {
@@ -26,7 +69,7 @@ export function Navbar() {
     return () => {
       document.removeEventListener("mousedown", handleClickOutside);
     };
-  }, [isMegaMenuOpen]);
+  }, [isMegaMenuOpen, closeMegaMenuImmediate]);
 
   return (
     <header
@@ -38,8 +81,9 @@ export function Navbar() {
           {/* Logo */}
           <Link
             href="/"
+            onMouseEnter={closeMegaMenuImmediate}
             onClick={() => {
-              setIsMegaMenuOpen(false);
+              closeMegaMenuImmediate();
               setIsMobileMenuOpen(false);
             }}
             className="flex items-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green focus-visible:ring-offset-2 focus-visible:ring-offset-brand-black rounded-sm"
@@ -58,10 +102,14 @@ export function Navbar() {
           {/* Desktop Navigation Links */}
           <nav className="hidden lg:flex items-center gap-7">
             {/* Soluciones MegaMenu Trigger */}
-            <div className="relative">
+            <div
+              className="relative py-2"
+              onMouseEnter={handleMegaMenuEnter}
+              onMouseLeave={handleMegaMenuLeave}
+            >
               <button
                 type="button"
-                onClick={() => setIsMegaMenuOpen((prev) => !prev)}
+                onClick={handleSolucionesClick}
                 aria-expanded={isMegaMenuOpen}
                 aria-controls="solutions-mega-menu"
                 className={`flex items-center gap-1.5 text-small font-medium transition-colors duration-150 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green rounded-md py-1.5 px-2 ${
@@ -87,7 +135,8 @@ export function Navbar() {
 
             <Link
               href="/industrias"
-              onClick={() => setIsMegaMenuOpen(false)}
+              onMouseEnter={closeMegaMenuImmediate}
+              onClick={closeMegaMenuImmediate}
               className="text-small font-medium text-text-inverse transition-colors duration-150 hover:text-brand-green focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green rounded-md py-1.5 px-2"
             >
               Industrias
@@ -95,7 +144,8 @@ export function Navbar() {
 
             <Link
               href="/soluciones/tecnologia"
-              onClick={() => setIsMegaMenuOpen(false)}
+              onMouseEnter={closeMegaMenuImmediate}
+              onClick={closeMegaMenuImmediate}
               className="text-small font-medium text-text-inverse transition-colors duration-150 hover:text-brand-green focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green rounded-md py-1.5 px-2"
             >
               Tecnología
@@ -103,7 +153,8 @@ export function Navbar() {
 
             <Link
               href="/casos-de-exito"
-              onClick={() => setIsMegaMenuOpen(false)}
+              onMouseEnter={closeMegaMenuImmediate}
+              onClick={closeMegaMenuImmediate}
               className="text-small font-medium text-text-inverse transition-colors duration-150 hover:text-brand-green focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green rounded-md py-1.5 px-2"
             >
               Casos de éxito
@@ -111,7 +162,8 @@ export function Navbar() {
 
             <Link
               href="/nosotros"
-              onClick={() => setIsMegaMenuOpen(false)}
+              onMouseEnter={closeMegaMenuImmediate}
+              onClick={closeMegaMenuImmediate}
               className="text-small font-medium text-text-inverse transition-colors duration-150 hover:text-brand-green focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green rounded-md py-1.5 px-2"
             >
               Nosotros
@@ -119,7 +171,8 @@ export function Navbar() {
 
             <Link
               href="/recursos"
-              onClick={() => setIsMegaMenuOpen(false)}
+              onMouseEnter={closeMegaMenuImmediate}
+              onClick={closeMegaMenuImmediate}
               className="text-small font-medium text-text-inverse transition-colors duration-150 hover:text-brand-green focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green rounded-md py-1.5 px-2"
             >
               Recursos
@@ -130,7 +183,8 @@ export function Navbar() {
           <div className="hidden lg:flex items-center gap-3">
             <Link
               href="/acceso-plataformas"
-              onClick={() => setIsMegaMenuOpen(false)}
+              onMouseEnter={closeMegaMenuImmediate}
+              onClick={closeMegaMenuImmediate}
             >
               <Button variant="dark" size="default">
                 Entrar a plataforma
@@ -139,7 +193,8 @@ export function Navbar() {
 
             <Link
               href="/solicitar-demo"
-              onClick={() => setIsMegaMenuOpen(false)}
+              onMouseEnter={closeMegaMenuImmediate}
+              onClick={closeMegaMenuImmediate}
             >
               <Button variant="primary" size="default">
                 Solicitar demo
@@ -152,7 +207,7 @@ export function Navbar() {
             <Link
               href="/acceso-plataformas"
               onClick={() => {
-                setIsMegaMenuOpen(false);
+                closeMegaMenuImmediate();
                 setIsMobileMenuOpen(false);
               }}
               className="hidden sm:inline-flex h-10 items-center justify-center rounded-lg border border-border-dark bg-surface-dark px-3.5 text-small font-medium text-text-inverse hover:border-brand-green/40 hover:text-brand-green focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green"
@@ -196,7 +251,9 @@ export function Navbar() {
       {/* Desktop MegaMenu Dropdown */}
       <MegaMenu
         isOpen={isMegaMenuOpen}
-        onClose={() => setIsMegaMenuOpen(false)}
+        onClose={closeMegaMenuImmediate}
+        onMouseEnter={handleMegaMenuEnter}
+        onMouseLeave={handleMegaMenuLeave}
       />
 
       {/* Mobile Menu Drawer */}

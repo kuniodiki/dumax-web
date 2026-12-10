@@ -7,6 +7,8 @@ import { Container } from "@/components/layout/container";
 interface MegaMenuProps {
   isOpen: boolean;
   onClose: () => void;
+  onMouseEnter?: () => void;
+  onMouseLeave?: () => void;
 }
 
 interface SolutionCategory {
@@ -59,7 +61,12 @@ const solutionCategories: SolutionCategory[] = [
   },
 ];
 
-export function MegaMenu({ isOpen, onClose }: MegaMenuProps) {
+export function MegaMenu({
+  isOpen,
+  onClose,
+  onMouseEnter,
+  onMouseLeave,
+}: MegaMenuProps) {
   const menuRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -85,6 +92,8 @@ export function MegaMenu({ isOpen, onClose }: MegaMenuProps) {
       id="solutions-mega-menu"
       role="region"
       aria-label="Menú de Soluciones"
+      onMouseEnter={onMouseEnter}
+      onMouseLeave={onMouseLeave}
       className="absolute left-0 top-full w-full border-b border-border-dark bg-surface-dark/95 backdrop-blur-md shadow-2xl transition-all duration-200 ease-out"
     >
       <Container className="py-8 sm:py-10">
