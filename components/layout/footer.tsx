@@ -141,7 +141,7 @@ export function Footer() {
                   href="/acceso-plataformas"
                   className="text-small text-text-inverse-secondary transition-colors hover:text-brand-green focus-visible:outline-none"
                 >
-                  Acceso clientes
+                  Entrar a plataforma
                 </Link>
               </li>
               <li>

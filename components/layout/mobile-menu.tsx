@@ -199,20 +199,25 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
             </div>
           ))}
 
-          {/* Acceso Clientes */}
+          {/* Entrar a plataforma */}
           <div className="pt-2">
             <Link
               href="/acceso-plataformas"
               onClick={onClose}
-              className="text-body font-medium text-text-inverse-secondary hover:text-brand-green block py-2"
+              className="text-body font-medium text-brand-green hover:underline block py-2"
             >
-              Acceso clientes →
+              Entrar a plataforma →
             </Link>
           </div>
         </div>
 
-        {/* Bottom CTA */}
-        <div className="pt-6 border-t border-border-dark">
+        {/* Bottom CTAs */}
+        <div className="pt-6 border-t border-border-dark space-y-3">
+          <Link href="/acceso-plataformas" onClick={onClose} className="block w-full">
+            <Button variant="dark" size="large" className="w-full">
+              Entrar a plataforma
+            </Button>
+          </Link>
           <Link href="/solicitar-demo" onClick={onClose} className="block w-full">
             <Button variant="primary" size="large" className="w-full">
               Solicitar demostración

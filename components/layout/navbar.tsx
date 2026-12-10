@@ -127,23 +127,38 @@ export function Navbar() {
           </nav>
 
           {/* Desktop Right CTAs */}
-          <div className="hidden lg:flex items-center gap-5">
+          <div className="hidden lg:flex items-center gap-3">
             <Link
               href="/acceso-plataformas"
-              className="text-small font-medium text-text-inverse-secondary transition-colors duration-150 hover:text-brand-green focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green rounded-md py-1.5 px-2"
+              onClick={() => setIsMegaMenuOpen(false)}
             >
-              Acceso clientes
+              <Button variant="dark" size="default">
+                Entrar a plataforma
+              </Button>
             </Link>
 
-            <Link href="/solicitar-demo">
+            <Link
+              href="/solicitar-demo"
+              onClick={() => setIsMegaMenuOpen(false)}
+            >
               <Button variant="primary" size="default">
                 Solicitar demo
               </Button>
             </Link>
           </div>
 
-          {/* Mobile Hamburger Button */}
-          <div className="flex lg:hidden items-center gap-3">
+          {/* Mobile Quick Platform Link + Hamburger Button */}
+          <div className="flex lg:hidden items-center gap-2.5">
+            <Link
+              href="/acceso-plataformas"
+              onClick={() => {
+                setIsMegaMenuOpen(false);
+                setIsMobileMenuOpen(false);
+              }}
+              className="hidden sm:inline-flex h-10 items-center justify-center rounded-lg border border-border-dark bg-surface-dark px-3.5 text-small font-medium text-text-inverse hover:border-brand-green/40 hover:text-brand-green focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green"
+            >
+              Entrar a plataforma
+            </Link>
             <button
               type="button"
               onClick={() => setIsMobileMenuOpen((prev) => !prev)}
